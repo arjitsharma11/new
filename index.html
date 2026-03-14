@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Shiv Confectioners | Best Bakery in Ghaziabad</title>
+    <style>
+        /* Modern Design Variables */
+        :root {
+            --primary: #d4a373; /* Premium Gold/Beige */
+            --dark: #1a1a1a;
+            --light: #fefae0;
+            --shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        
+        body { background-color: #fdfdfd; color: var(--dark); line-height: 1.6; }
+
+        /* Navbar - No Floats, No Errors */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 8%;
+            background: white;
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo { font-size: 1.5rem; font-weight: 800; color: var(--primary); }
+        .nav-links { display: flex; list-style: none; gap: 20px; }
+        .nav-links a { text-decoration: none; color: var(--dark); font-weight: 500; transition: 0.3s; }
+        .nav-links a:hover { color: var(--primary); }
+
+        /* Hero Section */
+        .hero {
+            height: 60vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1555507036-ab1f4038808a?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 { font-size: 3.5rem; margin-bottom: 10px; }
+
+        /* Product Grid */
+        .section { padding: 50px 8%; }
+        .section-title { text-align: center; margin-bottom: 40px; font-size: 2.5rem; color: var(--dark); }
+        
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: 0.3s;
+            text-align: center;
+        }
+
+        .product-card:hover { transform: translateY(-10px); }
+        .product-card img { width: 100%; height: 200px; object-fit: cover; }
+        .product-card h3 { padding: 15px 0; font-size: 1.2rem; }
+
+        /* Experience Section */
+        .experience { background: var(--light); padding: 60px 8%; border-radius: 20px; margin: 20px 8%; }
+        .exp-content { max-width: 800px; margin: 0 auto; text-align: center; }
+
+        /* Map & Footer */
+        .contact-container { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+        .map-frame { width: 100%; height: 300px; border-radius: 15px; border: none; }
+
+        footer { background: var(--dark); color: white; text-align: center; padding: 20px; margin-top: 40px; }
+
+        @media (max-width: 768px) {
+            .contact-container { grid-template-columns: 1fr; }
+            .hero h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">SHREE SHIV</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#experience">Our Story</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <h1>Shree Shiv Confectioners</h1>
+        <p>Quality Sweets & Fresh Fast Food in the heart of Ghaziabad</p>
+    </section>
+
+    <section class="section" id="products">
+        <h2 class="section-title">Our Products</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1601050690597-df056fb4ce7c?auto=format&fit=crop&w=500&q=60" alt="Patties">
+                <h3>Fresh Patties</h3>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=500&q=60" alt="Fast Food">
+                <h3>Readymade Fast Food</h3>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=500&q=60" alt="Cakes">
+                <h3>Cakes & Pastries</h3>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1598214886806-c87b84b7078b?auto=format&fit=crop&w=500&q=60" alt="Biscuits">
+                <h3>Biscuits & Chips</h3>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=500&q=60" alt="Soft Drinks">
+                <h3>Chilled Soft Drinks</h3>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1526367790999-0150786486a9?auto=format&fit=crop&w=500&q=60" alt="Household">
+                <h3>Home Essentials</h3>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1543083477-4f7f446db5d2?auto=format&fit=crop&w=500&q=60" alt="Tobacco">
+                <h3>Tobacco Products</h3>
+            </div>
+        </div>
+    </section>
+
+    <section class="experience" id="experience">
+        <div class="exp-content">
+            <h2 style="margin-bottom: 20px;">The Shree Shiv Experience</h2>
+            <p>With years of dedication, Shree Shiv Confectioners has become a household name in Govindpuram. We don't just sell products; we deliver hygiene, taste, and trust. From early morning breakfast items to late-night snacks, our shop is dedicated to fulfilling every household need under one roof.</p>
+            <br>
+            <p><strong>Our Specialty:</strong> Daily fresh cakes and high-quality fast food prepared with the finest ingredients.</p>
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <h2 class="section-title">Visit Us</h2>
+        <div class="contact-container">
+            <div>
+                <h3>Location Address:</h3>
+                <p>H-26, H Block, Govindpuram, Ghaziabad, Uttar Pradesh</p>
+                <br>
+                <h3>Hours:</h3>
+                <p>Open All Days: 8:00 AM - 10:00 PM</p>
+                <br>
+                <h3>Contact:</h3>
+                <p>Available for bulk orders and party bookings.</p>
+            </div>
+            <div>
+                <iframe class="map-frame" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m12!1m3!1d3499.697405165481!2d77.4789851755032!3d28.694186575631252!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cf19277777777%3A0x7777777777777777!2sGovindpuram%2C%20Ghaziabad%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1710240000000" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Shree Shiv Confectioners. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
